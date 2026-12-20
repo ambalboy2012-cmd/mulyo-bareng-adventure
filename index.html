@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mulyo Bareng Adventure - Sewa Alat Outdoor & Gunung</title>
+    <meta name="description" content="Rental perlengkapan mendaki gunung lengkap dan murah. Sewa tenda, carrier, sepatu gunung, jaket, kompor, hingga paket hemat 4 orang.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        /* Menyembunyikan scrollbar pada tab filter horizontal di HP */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 pb-20 md:pb-0">
+
+    <!-- NAVBAR (Sticky & Mobile Friendly) -->
+    <nav class="sticky top-0 z-50 bg-emerald-950/95 backdrop-blur-md text-white shadow-md">
+        <div class="max-w-5xl mx-auto px-4 py-3.5 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-lg bg-amber-500 flex items-center justify-center text-emerald-950 font-extrabold text-lg">
+                    <i class="fa-solid fa-mountain"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-base md:text-lg tracking-tight block leading-none">Mulyo Bareng</span>
+                    <span class="text-[11px] text-amber-400 font-semibold tracking-widest uppercase">Adventure</span>
+                </div>
+            </a>
+            <a href="#katalog" class="bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold text-xs md:text-sm px-4 py-2 rounded-full transition shadow">
+                Cek Alat
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative bg-emerald-900 text-white overflow-hidden">
+        <!-- Background Image Overlay -->
+        <div class="absolute inset-0 opacity-30 bg-[url('https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&q=80')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-emerald-950 via-emerald-950/60 to-transparent"></div>
+        
+        <div class="relative max-w-5xl mx-auto px-4 pt-12 pb-16 md:py-24 text-center md:text-left">
+            <span class="inline-block bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                ⛺ Solusi Praktis Naik Gunung Tanpa Ribet
+            </span>
+            <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
+                Siap Mendaki Bersama <span class="text-amber-400">Mulyo Bareng Adventure</span>
+            </h1>
+            <p class="text-stone-200 text-sm md:text-lg max-w-xl mb-7 leading-relaxed mx-auto md:mx-0">
+                Sewa perlengkapan gunung lengkap, bersih, dan terawat. Mulai dari tenda, carrier, sepatu, jaket, hingga paket hemat untuk tim 4 orang.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
+                <a href="#paket" class="bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold py-3.5 px-6 rounded-xl text-center shadow-lg transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-fire"></i> Lihat Paket 4 Orang
+                </a>
+                <a href="#katalog" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold py-3.5 px-6 rounded-xl text-center backdrop-blur-sm transition">
+                    Sewa Satuan
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- KEUNGGULAN SINGKAT -->
+    <section class="max-w-5xl mx-auto px-4 -mt-6 relative z-10">
+        <div class="grid grid-cols-3 gap-2 md:gap-4 bg-white p-4 rounded-2xl shadow-md border border-stone-100 text-center">
+            <div>
+                <div class="text-emerald-700 text-lg md:text-2xl mb-1"><i class="fa-solid fa-soap"></i></div>
+                <p class="text-xs md:text-sm font-bold text-stone-800">Wangi & Bersih</p>
+                <p class="text-[10px] md:text-xs text-stone-500">Selalu dicuci tiap balik</p>
+            </div>
+            <div class="border-x border-stone-100">
+                <div class="text-amber-500 text-lg md:text-2xl mb-1"><i class="fa-solid fa-tags"></i></div>
+                <p class="text-xs md:text-sm font-bold text-stone-800">Harga Pelajar</p>
+                <p class="text-[10px] md:text-xs text-stone-500">Paket rombongan hemat</p>
+            </div>
+            <div>
+                <div class="text-emerald-700 text-lg md:text-2xl mb-1"><i class="fa-brands fa-whatsapp"></i></div>
+                <p class="text-xs md:text-sm font-bold text-stone-800">Booking Cepat</p>
+                <p class="text-[10px] md:text-xs text-stone-500">Cek stok langsung via WA</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAKET HEMAT 4 ORANG (HIGHLIGHT) -->
+    <section id="paket" class="max-w-5xl mx-auto px-4 pt-12">
+        <div class="flex items-center justify-between mb-4">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Paling Laris</span>
+                <h2 class="text-xl md:text-2xl font-extrabold text-stone-900">Paket Hemat 4 Orang</h2>
+            </div>
+        </div>
+
+        <div class="bg-gradient-to-br from-emerald-900 to-emerald-950 rounded-2xl p-5 md:p-7 text-white shadow-xl border border-emerald-800 relative overflow-hidden">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div>
+                    <span class="bg-amber-500 text-emerald-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase">
+                        Paket Rombongan 4 Orang
+                    </span>
+                    <h3 class="text-2xl font-bold mt-3 mb-2">Paket Camp Ceria (4 Pendaki)</h3>
+                    <p class="text-emerald-200 text-xs md:text-sm mb-4">Sudah lengkap untuk kebutuhan camp 1 kelompok, tinggal bawa logistik & pakaian pribadi!</p>
+                    
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-stone-100">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 1x Tenda Kapasitas 4 Orang (Double Layer)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 2x Tas Carrier (50L - 60L)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 4x Matras Spons / Foil</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 4x Sleeping Bag (SB)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 1x Kompor Portable + 1x Nesting</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 2x Headlamp / Lampu Tenda</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-sm p-5 rounded-xl border border-white/15 text-center md:min-w-[230px]">
+                    <p class="text-xs text-emerald-200">Harga Sewa / Hari</p>
+                    <p class="text-3xl font-extrabold text-amber-400 my-1">Rp 95.000</p>
+                    <p class="text-[11px] text-stone-300 mb-4">*Patungan cuma ~Rp 23rb/orang!</p>
+                    <button onclick="pesanWA('Paket Camp Ceria (4 Orang)', 'Rp 95.000/hari')" class="w-full bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold py-3 px-4 rounded-xl text-sm transition shadow-lg flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Booking Paket Ini
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATALOG ALAT SATUAN -->
+    <section id="katalog" class="max-w-5xl mx-auto px-4 pt-12">
+        <div class="mb-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Daftar Perlengkapan</span>
+            <h2 class="text-xl md:text-2xl font-extrabold text-stone-900">Sewa Alat Satuan</h2>
+        </div>
+
+        <!-- Filter Kategori (Horizontal Scroll di HP) -->
+        <div class="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-4" id="filter-buttons">
+            <button onclick="filterAlat('semua', this)" class="filter-btn active bg-emerald-800 text-white text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Semua Alat</button>
+            <button onclick="filterAlat('tenda', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Tenda & Tidur</button>
+            <button onclick="filterAlat('tas', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Tas & Carrier</button>
+            <button onclick="filterAlat('apparel', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Jaket, Sepatu & Celana</button>
+            <button onclick="filterAlat('masak', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Kompor & Masak</button>
+            <button onclick="filterAlat('aksesoris', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Tracking Pole & Lainnya</button>
+        </div>
+
+        <!-- Grid Produk (2 Kolom di HP agar rapi & hemat scroll) -->
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-5" id="katalog-grid">
+            <!-- Item akan diisi otomatis oleh JavaScript di bawah -->
+        </div>
+    </section>
+
+    <!-- SYARAT & KETENTUAN SEWA -->
+    <section class="max-w-5xl mx-auto px-4 pt-12 pb-8">
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5 md:p-6">
+            <h3 class="font-bold text-stone-900 text-base md:text-lg mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-clipboard-list text-amber-600"></i> Syarat & Ketentuan Sewa
+            </h3>
+            <ul class="space-y-2 text-xs md:text-sm text-stone-700 list-disc pl-5">
+                <li>Wajib meninggalkan identitas asli yang masih berlaku (<strong>KTP / SIM / Kartu Pelajar</strong>).</li>
+                <li>Hitungan sewa per <strong>24 jam</strong> (1 hari). Keterlambatan pengembalian dikenakan denda sesuai ketentuan.</li>
+                <li>Booking minimal H-1 dengan DP atau konfirmasi jadwal pengambilan via WhatsApp.</li>
+                <li>Alat dikembalikan dalam kondisi lengkap (kerusakan berat/hilang menjadi tanggung jawab penyewa).</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 text-xs py-8 px-4 text-center">
+        <p class="font-bold text-white text-sm mb-1">Mulyo Bareng Adventure</p>
+        <p class="mb-3">Basecamp Penyewaan Alat Outdoor & Perlengkapan Pendakian Gunung</p>
+        <p>&copy; 2026 Mulyo Bareng Adventure. All rights reserved.</p>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BAR (Khusus Mobile di Bagian Bawah) -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-stone-200 p-3 md:hidden z-40 flex items-center justify-between shadow-lg">
+        <div>
+            <p class="text-[11px] text-stone-500">Tanya stok atau booking?</p>
+            <p class="text-xs font-bold text-stone-800">Admin Mulyo Bareng</p>
+        </div>
+        <button onclick="pesanWA('Tanya ketersediaan alat outdoor', '-')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl flex items-center gap-2 shadow">
+            <i class="fa-brands fa-whatsapp text-base"></i> Chat WhatsApp
+        </button>
+    </div>
+
+    <!-- JAVASCRIPT DATA ALAT & FUNGSI WHATSAPP -->
+    <script>
+        // GANTI NOMOR WHATSAPP KLIEN DI SINI (Awali dengan 62)
+        const NOMOR_WA = "6281234567890";
+
+        // DATA ALAT (Bisa kamu edit harga dan nama barangnya sesuai daftar klien)
+        const daftarAlat = [
+            { nama: "Tenda Kapasitas 4 Orang", kategori: "tenda", harga: "Rp 35.000/hari", ket: "Double layer, tahan hujan", icon: "fa-campground" },
+            { nama: "Tenda Kapasitas 2 Orang", kategori: "tenda", harga: "Rp 25.000/hari", ket: "Ringan, frame alloy/fiber", icon: "fa-campground" },
+            { nama: "Tas Carrier / Keril 60L", kategori: "tas", harga: "Rp 20.000/hari", ket: "Include raincover", icon: "fa-suitcase-rolling" },
+            { nama: "Tas Daypack / Pendakian 30L", kategori: "tas", harga: "Rp 15.000/hari", ket: "Cocok tektok / summit", icon: "fa-bag-shopping" },
+            { nama: "Sepatu Gunung / Hiking", kategori: "apparel", harga: "Rp 25.000/hari", ket: "Size 38 - 44, sol anti slip", icon: "fa-shoe-prints" },
+            { nama: "Jaket Gunung Waterproof", kategori: "apparel", harga: "Rp 20.000/hari", ket: "Inner polar hangat", icon: "fa-shirt" },
+            { nama: "Celana Gunung Quickdry", kategori: "apparel", harga: "Rp 15.000/hari", ket: "Bahan stretch & cepat kering", icon: "fa-person-hiking" },
+            { nama: "Kompor Portable Kotak", kategori: "masak", harga: "Rp 10.000/hari", ket: "Belum termasuk gas", icon: "fa-fire-burner" },
+            { nama: "Gas Canister / Hi-Cook (Isi)", kategori: "masak", harga: "Rp 12.000/pcs", ket: "Refill / baru siap pakai", icon: "fa-gas-pump" },
+            { nama: "Tracking Pole (Sepasang)", kategori: "aksesoris", harga: "Rp 10.000/hari", ket: "Ringan & bisa dilipat", icon: "fa-person-walking-with-cane" },
+            { nama: "Sleeping Bag (SB) Polar", kategori: "tenda", harga: "Rp 10.000/hari", ket: "Bersih & wangi", icon: "fa-bed" },
+            { nama: "Headlamp / Senter Kepala", kategori: "aksesoris", harga: "Rp 8.000/hari", ket: "Cahaya terang + baterai", icon: "fa-lightbulb" }
+        ];
+
+        const grid = document.getElementById('katalog-grid');
+
+        function renderAlat(kategori) {
+            grid.innerHTML = "";
+            const filtered = kategori === 'semua' ? daftarAlat : daftarAlat.filter(item => item.kategori === kategori);
+            
+            filtered.forEach(item => {
+                grid.innerHTML += `
+                    <div class="bg-white rounded-2xl p-3.5 border border-stone-200/80 shadow-sm flex flex-col justify-between hover:border-emerald-500 transition">
+                        <div>
+                            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid ${item.icon}"></i>
+                            </div>
+                            <h3 class="font-bold text-stone-800 text-sm leading-snug mb-1">${item.nama}</h3>
+                            <p class="text-[11px] text-stone-500 mb-3">${item.ket}</p>
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-emerald-700 text-sm mb-2.5">${item.harga}</p>
+                            <button onclick="pesanWA('${item.nama}', '${item.harga}')" class="w-full bg-stone-100 hover:bg-emerald-700 hover:text-white text-stone-800 font-bold text-xs py-2 rounded-lg transition">
+                                Sewa Alat
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function filterAlat(kategori, btnElement) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-emerald-800', 'text-white');
+                btn.classList.add('bg-white', 'text-stone-600', 'border', 'border-stone-200');
+            });
+            btnElement.classList.remove('bg-white', 'text-stone-600', 'border', 'border-stone-200');
+            btnElement.classList.add('bg-emerald-800', 'text-white');
+            renderAlat(kategori);
+        }
+
+        function pesanWA(namaItem, hargaItem) {
+            const pesan = `Halo Admin *Mulyo Bareng Adventure*, saya mau tanya stok & booking sewa:\n\n` +
+                          `• *Item:* ${namaItem}\n` +
+                          `• *Harga:* ${hargaItem}\n` +
+                          `• *Tanggal Ambil:* ...\n` +
+                          `• *Durasi Sewa:* ... hari\n\n` +
+                          `Mohon infonya ya min, terima kasih!`;
+            const url = `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(pesan)}`;
+            window.open(url, '_blank');
+        }
+
+        // Tampilkan semua alat saat pertama kali dibuka
+        renderAlat('semua');
+    </script>
+</body>
+</html>
