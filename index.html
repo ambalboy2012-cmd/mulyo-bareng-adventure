@@ -67,4 +67,564 @@
         </div>
     </header>
 
-    <!-- KEUNGGULAN SINGKAT
+    <!-- KEUNGGULAN SINGKAT -->
+    <section class="max-w-5xl mx-auto px-4 -mt-6 relative z-10">
+        <div class="grid grid-cols-3 gap-2 md:gap-4 bg-white p-3.5 rounded-2xl shadow-md border border-stone-100 text-center">
+            <div>
+                <div class="text-emerald-700 text-base md:text-xl mb-1"><i class="fa-solid fa-soap"></i></div>
+                <p class="text-xs font-bold text-stone-800">Wangi & Bersih</p>
+                <p class="text-[10px] text-stone-500">Dicuci tiap selesai sewa</p>
+            </div>
+            <div class="border-x border-stone-100">
+                <div class="text-amber-500 text-base md:text-xl mb-1"><i class="fa-solid fa-receipt"></i></div>
+                <p class="text-xs font-bold text-stone-800">Nota Otomatis</p>
+                <p class="text-[10px] text-stone-500">Hitung total sewa instan</p>
+            </div>
+            <div>
+                <div class="text-emerald-700 text-base md:text-xl mb-1"><i class="fa-brands fa-whatsapp"></i></div>
+                <p class="text-xs font-bold text-stone-800">Langsung Booking</p>
+                <p class="text-[10px] text-stone-500">Kirim nota ke WA Admin</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAKET HEMAT 4 ORANG -->
+    <section id="paket" class="max-w-5xl mx-auto px-4 pt-10">
+        <div class="mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Paling Laris</span>
+            <h2 class="text-xl md:text-2xl font-extrabold text-stone-900">Paket Hemat 4 Orang</h2>
+        </div>
+
+        <div class="bg-gradient-to-br from-emerald-900 to-emerald-950 rounded-2xl p-5 md:p-7 text-white shadow-xl border border-emerald-800">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-5">
+                <div>
+                    <span class="bg-amber-500 text-emerald-950 text-[11px] font-extrabold px-3 py-1 rounded-full uppercase">
+                        Paket Rombongan 4 Orang
+                    </span>
+                    <h3 class="text-xl md:text-2xl font-bold mt-2.5 mb-1.5">Paket Camp Ceria (4 Pendaki)</h3>
+                    <p class="text-emerald-200 text-xs mb-4">Sudah lengkap untuk camp 1 kelompok, tinggal bawa logistik & pakaian pribadi!</p>
+                    
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs md:text-sm text-stone-100">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 1x Tenda Kapasitas 4 Orang</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 2x Tas Carrier (50L - 60L)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 4x Matras Spons / Foil</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 4x Sleeping Bag (SB)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 1x Kompor Portable + Nesting</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> 2x Headlamp / Lampu Tenda</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-sm p-4 rounded-xl border border-white/15 text-center md:min-w-[230px]">
+                    <p class="text-xs text-emerald-200">Harga Sewa / Hari</p>
+                    <p class="text-2xl md:text-3xl font-extrabold text-amber-400 my-1">Rp 95.000</p>
+                    <p class="text-[11px] text-stone-300 mb-3">*Patungan ~Rp 23.750/orang</p>
+                    <button onclick="tambahKeKeranjang('paket-4', 'Paket Camp Ceria (4 Orang)', 95000, 'hari')" class="w-full bg-amber-500 hover:bg-amber-400 active:scale-95 text-emerald-950 font-bold py-3 px-4 rounded-xl text-xs md:text-sm transition shadow-lg flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-cart-plus text-base"></i> Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KATALOG ALAT SATUAN -->
+    <section id="katalog" class="max-w-5xl mx-auto px-4 pt-10">
+        <div class="mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Daftar Perlengkapan</span>
+            <h2 class="text-xl md:text-2xl font-extrabold text-stone-900">Sewa Alat Satuan</h2>
+        </div>
+
+        <!-- Filter Kategori -->
+        <div class="flex gap-2 overflow-x-auto no-scrollbar pb-3 mb-3" id="filter-buttons">
+            <button onclick="filterAlat('semua', this)" class="filter-btn active bg-emerald-800 text-white text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Semua Alat</button>
+            <button onclick="filterAlat('tenda', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Tenda & Tidur</button>
+            <button onclick="filterAlat('tas', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Tas & Carrier</button>
+            <button onclick="filterAlat('apparel', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Jaket, Sepatu & Celana</button>
+            <button onclick="filterAlat('masak', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Kompor & Gas</button>
+            <button onclick="filterAlat('aksesoris', this)" class="filter-btn bg-white text-stone-600 border border-stone-200 text-xs font-semibold px-4 py-2 rounded-full whitespace-nowrap transition">Tracking Pole & Lainnya</button>
+        </div>
+
+        <!-- Grid Produk -->
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4" id="katalog-grid"></div>
+    </section>
+
+    <!-- SYARAT & KETENTUAN -->
+    <section class="max-w-5xl mx-auto px-4 pt-10 pb-6">
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 md:p-6">
+            <h3 class="font-bold text-stone-900 text-sm md:text-base mb-2.5 flex items-center gap-2">
+                <i class="fa-solid fa-clipboard-list text-amber-600"></i> Syarat & Ketentuan Sewa
+            </h3>
+            <ul class="space-y-1.5 text-xs md:text-sm text-stone-700 list-disc pl-5">
+                <li>Wajib meninggalkan identitas asli yang masih berlaku (<strong>KTP / SIM / Kartu Pelajar</strong>).</li>
+                <li>Hitungan sewa per <strong>24 jam</strong> (1 hari).</li>
+                <li>Simpan atau kirim <strong>Nota Digital</strong> ke WhatsApp admin untuk mengunci stok alat.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-400 text-xs py-7 px-4 text-center">
+        <p class="font-bold text-white text-sm mb-1">Mulyo Bareng Adventure</p>
+        <p class="mb-2">Basecamp Penyewaan Alat Outdoor & Perlengkapan Pendakian Gunung</p>
+        <p>&copy; 2026 Mulyo Bareng Adventure</p>
+    </footer>
+
+    <!-- FLOATING BAR KERANJANG DI BAWAH (Tampil jika ada isi keranjang) -->
+    <div id="floating-cart-bar" class="fixed bottom-3 left-3 right-3 max-w-2xl mx-auto bg-emerald-950 text-white rounded-2xl p-3.5 shadow-2xl border border-emerald-700 z-40 hidden transition-all">
+        <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-500 text-emerald-950 font-extrabold flex items-center justify-center relative">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span id="float-qty" class="absolute -top-1.5 -right-1.5 bg-red-500 text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </div>
+                <div>
+                    <p class="text-[11px] text-emerald-300">Estimasi Sewa (<span id="float-durasi">1</span> Hari)</p>
+                    <p id="float-total" class="text-sm md:text-base font-extrabold text-amber-400">Rp 0</p>
+                </div>
+            </div>
+            <button onclick="bukaKeranjang()" class="bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold text-xs md:text-sm px-4 py-2.5 rounded-xl flex items-center gap-1.5 shadow">
+                Lihat Keranjang & Nota <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- MODAL KERANJANG & FORM DATA PENYEWA -->
+    <div id="modal-keranjang" class="fixed inset-0 bg-black/60 backdrop-blur-xs z-50 hidden flex items-end md:items-center justify-center">
+        <div class="bg-white w-full max-w-lg rounded-t-3xl md:rounded-3xl max-h-[90vh] flex flex-col overflow-hidden shadow-2xl">
+            <!-- Header Modal -->
+            <div class="px-5 py-4 border-b border-stone-200 flex justify-between items-center bg-stone-50">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-basket-shopping text-emerald-700"></i>
+                    <h3 class="font-extrabold text-stone-900 text-base">Keranjang Sewa</h3>
+                </div>
+                <button onclick="tutupKeranjang()" class="w-8 h-8 rounded-full bg-stone-200 text-stone-700 flex items-center justify-center hover:bg-stone-300">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Body Modal (Scrollable) -->
+            <div class="p-5 overflow-y-auto space-y-5 flex-1">
+                <!-- List Item Keranjang -->
+                <div>
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-xs font-bold uppercase text-stone-500">Daftar Alat Dipilih</span>
+                        <button onclick="kosongkanKeranjang()" class="text-xs text-red-600 font-semibold hover:underline">Hapus Semua</button>
+                    </div>
+                    <div id="list-keranjang" class="space-y-2.5">
+                        <!-- Diisi JS -->
+                    </div>
+                </div>
+
+                <!-- Pengaturan Durasi & Data Penyewa -->
+                <div id="form-penyewa-section" class="border-t border-stone-200 pt-4 space-y-3">
+                    <h4 class="text-xs font-bold uppercase text-stone-500">Detail Sewa (Untuk Nota)</h4>
+                    
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Durasi Sewa (Hari)</label>
+                            <div class="flex items-center border border-stone-300 rounded-xl overflow-hidden">
+                                <button type="button" onclick="ubahDurasi(-1)" class="px-3 py-2 bg-stone-100 hover:bg-stone-200 font-bold text-stone-700">-</button>
+                                <input type="number" id="input-durasi" value="1" min="1" onchange="updateTampilanKeranjang()" class="w-full text-center text-sm font-bold text-stone-800 focus:outline-none">
+                                <button type="button" onclick="ubahDurasi(1)" class="px-3 py-2 bg-stone-100 hover:bg-stone-200 font-bold text-stone-700">+</button>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Tgl Pengambilan</label>
+                            <input type="date" id="input-tanggal" class="w-full border border-stone-300 rounded-xl px-3 py-2 text-xs font-semibold text-stone-800 focus:outline-emerald-600">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Nama Penyewa *</label>
+                            <input type="text" id="input-nama" placeholder="Contoh: Budi Santoso" class="w-full border border-stone-300 rounded-xl px-3 py-2 text-xs text-stone-800 focus:outline-emerald-600">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-stone-700 mb-1">Tujuan Gunung</label>
+                            <input type="text" id="input-tujuan" placeholder="Contoh: Prau / Sindoro" class="w-full border border-stone-300 rounded-xl px-3 py-2 text-xs text-stone-800 focus:outline-emerald-600">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Modal -->
+            <div id="footer-keranjang" class="p-4 border-t border-stone-200 bg-stone-50">
+                <div class="flex justify-between items-center mb-3">
+                    <span class="text-xs font-semibold text-stone-600">Total Biaya Sewa:</span>
+                    <span id="modal-total-harga" class="text-lg font-extrabold text-emerald-800">Rp 0</span>
+                </div>
+                <button onclick="buatNota()" class="w-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold py-3.5 rounded-xl text-sm shadow-lg flex items-center justify-center gap-2 transition">
+                    <i class="fa-solid fa-receipt"></i> Buat Nota Sekarang
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL HASIL NOTA DIGITAL -->
+    <div id="modal-nota" class="fixed inset-0 bg-black/75 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-md rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[92vh]">
+            <div class="bg-emerald-950 text-white px-4 py-3 flex justify-between items-center">
+                <span class="text-xs font-bold flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> Nota Booking Berhasil Dibuat</span>
+                <button onclick="tutupNota()" class="text-stone-300 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+            </div>
+
+            <!-- AREA STRUK NOTA (Siap di-screenshot) -->
+            <div class="p-4 overflow-y-auto bg-stone-200">
+                <div id="nota-print-area" class="bg-white p-5 rounded-xl shadow-sm border border-stone-300 font-nota text-stone-800 text-xs">
+                    <div class="text-center border-b-2 border-dashed border-stone-300 pb-3 mb-3">
+                        <p class="font-bold text-sm text-stone-900 uppercase tracking-wider">MULYO BARENG ADVENTURE</p>
+                        <p class="text-[11px] text-stone-500">Sewa Alat Outdoor & Pendakian Gunung</p>
+                        <p id="nota-kode" class="text-[11px] font-bold text-emerald-800 mt-1">NO: #MBA-0000</p>
+                    </div>
+
+                    <div class="space-y-1 text-[11px] border-b border-dashed border-stone-300 pb-3 mb-3">
+                        <div class="flex justify-between">
+                            <span class="text-stone-500">Tgl Cetak:</span>
+                            <span id="nota-tgl-cetak" class="font-semibold">-</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-stone-500">Penyewa:</span>
+                            <span id="nota-nama" class="font-bold uppercase">-</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-stone-500">Tgl Ambil:</span>
+                            <span id="nota-tgl-ambil" class="font-semibold">-</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-stone-500">Durasi Sewa:</span>
+                            <span id="nota-durasi" class="font-bold text-emerald-800">1 Hari</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-stone-500">Tujuan:</span>
+                            <span id="nota-tujuan" class="font-semibold">-</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-2">
+                        <p class="font-bold text-[11px] text-stone-500 mb-1.5">RINCIAN SEWA:</p>
+                        <div id="nota-items" class="space-y-2 border-b border-dashed border-stone-300 pb-3">
+                            <!-- Item nota diisi JS -->
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center pt-1 text-sm font-bold text-stone-900">
+                        <span>TOTAL BAYAR</span>
+                        <span id="nota-grand-total" class="text-emerald-800">Rp 0</span>
+                    </div>
+
+                    <div class="mt-4 pt-3 border-t border-dashed border-stone-300 text-center text-[10px] text-stone-500 space-y-1">
+                        <p>*Harap tunjukkan nota ini & KTP/SIM asli saat pengambilan alat di basecamp.</p>
+                        <p class="font-bold text-stone-700">Terima kasih & Salam Lestari! ⛰️</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TOMBOL AKSI NOTA -->
+            <div class="p-4 bg-white border-t border-stone-200 space-y-2">
+                <button onclick="kirimNotaWA()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl text-xs md:text-sm flex items-center justify-center gap-2 shadow">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Kirim Nota ke WhatsApp Admin
+                </button>
+                <div class="grid grid-cols-2 gap-2">
+                    <button onclick="salinTeksNota()" class="bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold py-2.5 rounded-xl text-xs flex items-center justify-center gap-1.5">
+                        <i class="fa-regular fa-copy"></i> Salin Teks Nota
+                    </button>
+                    <button onclick="tutupNota()" class="bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold py-2.5 rounded-xl text-xs">
+                        Tutup / Edit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFIKASI TAMBAH KE KERANJANG -->
+    <div id="toast" class="fixed top-16 left-1/2 -translate-x-1/2 bg-stone-900 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-xl z-50 hidden items-center gap-2">
+        <i class="fa-solid fa-circle-check text-amber-400"></i>
+        <span id="toast-msg">Ditambahkan ke keranjang</span>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // GANTI NOMOR WHATSAPP ADMIN DI SINI (Awali dengan 62)
+        const NOMOR_WA = "6281234567890";
+
+        // DATA ALAT (satuan: 'hari' = dikalikan durasi hari, 'pcs' = beli putus seperti gas canister)
+        const daftarAlat = [
+            { id: "tenda-4", nama: "Tenda Kapasitas 4 Orang", kategori: "tenda", harga: 35000, satuan: "hari", ket: "Double layer, tahan hujan", icon: "fa-campground" },
+            { id: "tenda-2", nama: "Tenda Kapasitas 2 Orang", kategori: "tenda", harga: 25000, satuan: "hari", ket: "Ringan, frame alloy/fiber", icon: "fa-campground" },
+            { id: "keril-60", nama: "Tas Carrier / Keril 60L", kategori: "tas", harga: 20000, satuan: "hari", ket: "Include raincover", icon: "fa-suitcase-rolling" },
+            { id: "daypack-30", nama: "Tas Daypack 30L", kategori: "tas", harga: 15000, satuan: "hari", ket: "Cocok tektok / summit", icon: "fa-bag-shopping" },
+            { id: "sepatu", nama: "Sepatu Gunung / Hiking", kategori: "apparel", harga: 25000, satuan: "hari", ket: "Size 38 - 44, sol anti slip", icon: "fa-shoe-prints" },
+            { id: "jaket", nama: "Jaket Gunung Waterproof", kategori: "apparel", harga: 20000, satuan: "hari", ket: "Inner polar hangat", icon: "fa-shirt" },
+            { id: "celana", nama: "Celana Gunung Quickdry", kategori: "apparel", harga: 15000, satuan: "hari", ket: "Stretch & cepat kering", icon: "fa-person-hiking" },
+            { id: "kompor", nama: "Kompor Portable Kotak", kategori: "masak", harga: 10000, satuan: "hari", ket: "Belum termasuk gas", icon: "fa-fire-burner" },
+            { id: "canister", nama: "Gas Canister / Hi-Cook", kategori: "masak", harga: 12000, satuan: "pcs", ket: "Isi penuh (tidak dikali hari)", icon: "fa-gas-pump" },
+            { id: "pole", nama: "Tracking Pole (Sepasang)", kategori: "aksesoris", harga: 10000, satuan: "hari", ket: "Ringan & bisa dilipat", icon: "fa-person-walking-with-cane" },
+            { id: "sb", nama: "Sleeping Bag (SB) Polar", kategori: "tenda", harga: 10000, satuan: "hari", ket: "Bersih & wangi", icon: "fa-bed" },
+            { id: "headlamp", nama: "Headlamp / Senter Kepala", kategori: "aksesoris", harga: 8000, satuan: "hari", ket: "Cahaya terang + baterai", icon: "fa-lightbulb" }
+        ];
+
+        let keranjang = [];
+        let teksNotaTerakhir = "";
+
+        // Set default tanggal hari ini di input tanggal
+        document.getElementById('input-tanggal').valueAsDate = new Date();
+
+        function formatRupiah(angka) {
+            return "Rp " + angka.toLocaleString("id-ID");
+        }
+
+        function renderAlat(kategori) {
+            const grid = document.getElementById('katalog-grid');
+            grid.innerHTML = "";
+            const filtered = kategori === 'semua' ? daftarAlat : daftarAlat.filter(item => item.kategori === kategori);
+            
+            filtered.forEach(item => {
+                const labelSatuan = item.satuan === 'pcs' ? '/pcs' : '/hari';
+                grid.innerHTML += `
+                    <div class="bg-white rounded-2xl p-3.5 border border-stone-200/80 shadow-sm flex flex-col justify-between hover:border-emerald-500 transition">
+                        <div>
+                            <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-base mb-2.5">
+                                <i class="fa-solid ${item.icon}"></i>
+                            </div>
+                            <h3 class="font-bold text-stone-800 text-xs md:text-sm leading-snug mb-1">${item.nama}</h3>
+                            <p class="text-[10px] md:text-[11px] text-stone-500 mb-3">${item.ket}</p>
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-emerald-700 text-xs md:text-sm mb-2">${formatRupiah(item.harga)}<span class="font-normal text-[10px] text-stone-500">${labelSatuan}</span></p>
+                            <button onclick="tambahKeKeranjang('${item.id}', '${item.nama}', ${item.harga}, '${item.satuan}')" class="w-full bg-emerald-50 hover:bg-emerald-700 active:scale-95 text-emerald-900 hover:text-white border border-emerald-200 font-bold text-xs py-2 rounded-xl transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-plus"></i> Keranjang
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function filterAlat(kategori, btnElement) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-emerald-800', 'text-white');
+                btn.classList.add('bg-white', 'text-stone-600', 'border', 'border-stone-200');
+            });
+            btnElement.classList.remove('bg-white', 'text-stone-600', 'border', 'border-stone-200');
+            btnElement.classList.add('bg-emerald-800', 'text-white');
+            renderAlat(kategori);
+        }
+
+        function tambahKeKeranjang(id, nama, harga, satuan) {
+            const existing = keranjang.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                keranjang.push({ id, nama, harga, satuan, qty: 1 });
+            }
+            updateTampilanKeranjang();
+            tampilkanToast(`${nama} masuk keranjang!`);
+        }
+
+        function ubahQty(id, delta) {
+            const index = keranjang.findIndex(item => item.id === id);
+            if (index !== -1) {
+                keranjang[index].qty += delta;
+                if (keranjang[index].qty <= 0) {
+                    keranjang.splice(index, 1);
+                }
+            }
+            updateTampilanKeranjang();
+        }
+
+        function kosongkanKeranjang() {
+            keranjang = [];
+            updateTampilanKeranjang();
+        }
+
+        function ubahDurasi(delta) {
+            const input = document.getElementById('input-durasi');
+            let val = parseInt(input.value) || 1;
+            val = Math.max(1, val + delta);
+            input.value = val;
+            updateTampilanKeranjang();
+        }
+
+        function hitungTotal() {
+            const durasi = Math.max(1, parseInt(document.getElementById('input-durasi').value) || 1);
+            let total = 0;
+            let totalItem = 0;
+
+            keranjang.forEach(item => {
+                totalItem += item.qty;
+                // Jika satuan 'pcs' (seperti gas canister), tidak dikalikan jumlah hari
+                const pengaliHari = item.satuan === 'pcs' ? 1 : durasi;
+                total += item.harga * item.qty * pengaliHari;
+            });
+
+            return { total, totalItem, durasi };
+        }
+
+        function updateTampilanKeranjang() {
+            const { total, totalItem, durasi } = hitungTotal();
+            
+            // Update Badge Navbar & Floating Bar
+            document.getElementById('nav-badge').innerText = totalItem;
+            document.getElementById('float-qty').innerText = totalItem;
+            document.getElementById('float-durasi').innerText = durasi;
+            document.getElementById('float-total').innerText = formatRupiah(total);
+            document.getElementById('modal-total-harga').innerText = formatRupiah(total);
+
+            const floatBar = document.getElementById('floating-cart-bar');
+            if (totalItem > 0) {
+                floatBar.classList.remove('hidden');
+            } else {
+                floatBar.classList.add('hidden');
+            }
+
+            // Render list item di dalam Modal Keranjang
+            const listContainer = document.getElementById('list-keranjang');
+            const formSection = document.getElementById('form-penyewa-section');
+            const footerSection = document.getElementById('footer-keranjang');
+
+            if (keranjang.length === 0) {
+                listContainer.innerHTML = `
+                    <div class="text-center py-8 bg-stone-50 rounded-2xl border border-dashed border-stone-300">
+                        <i class="fa-solid fa-basket-shopping text-3xl text-stone-300 mb-2"></i>
+                        <p class="text-xs font-semibold text-stone-500">Keranjang sewa masih kosong.</p>
+                        <p class="text-[11px] text-stone-400">Silakan pilih alat atau paket terlebih dahulu.</p>
+                    </div>
+                `;
+                formSection.classList.add('hidden');
+                footerSection.classList.add('hidden');
+            } else {
+                formSection.classList.remove('hidden');
+                footerSection.classList.remove('hidden');
+                listContainer.innerHTML = "";
+
+                keranjang.forEach(item => {
+                    const subTotal = item.harga * item.qty * (item.satuan === 'pcs' ? 1 : durasi);
+                    const infoHari = item.satuan === 'pcs' ? 'beli putus' : `x ${durasi} hari`;
+                    listContainer.innerHTML += `
+                        <div class="flex items-center justify-between bg-stone-50 p-3 rounded-xl border border-stone-200">
+                            <div class="pr-2">
+                                <p class="text-xs font-bold text-stone-800">${item.nama}</p>
+                                <p class="text-[11px] text-stone-500">${formatRupiah(item.harga)} (${infoHari}) = <strong class="text-emerald-700">${formatRupiah(subTotal)}</strong></p>
+                            </div>
+                            <div class="flex items-center gap-2 bg-white border border-stone-200 rounded-lg px-1.5 py-1">
+                                <button onclick="ubahQty('${item.id}', -1)" class="w-6 h-6 rounded bg-stone-100 hover:bg-red-100 hover:text-red-600 font-bold text-xs">-</button>
+                                <span class="text-xs font-extrabold w-5 text-center">${item.qty}</span>
+                                <button onclick="ubahQty('${item.id}', 1)" class="w-6 h-6 rounded bg-stone-100 hover:bg-emerald-100 hover:text-emerald-700 font-bold text-xs">+</button>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+        }
+
+        function bukaKeranjang() {
+            updateTampilanKeranjang();
+            document.getElementById('modal-keranjang').classList.remove('hidden');
+        }
+
+        function tutupKeranjang() {
+            document.getElementById('modal-keranjang').classList.add('hidden');
+        }
+
+        function buatNota() {
+            if (keranjang.length === 0) return;
+
+            const namaPenyewa = document.getElementById('input-nama').value.trim();
+            if (!namaPenyewa) {
+                alert("Silakan isi Nama Penyewa terlebih dahulu untuk dicantumkan di nota.");
+                document.getElementById('input-nama').focus();
+                return;
+            }
+
+            const tujuan = document.getElementById('input-tujuan').value.trim() || "-";
+            const tglAmbilRaw = document.getElementById('input-tanggal').value;
+            const { total, durasi } = hitungTotal();
+
+            // Generate Nomor Nota Unik
+            const randomNum = Math.floor(1000 + Math.random() * 9000);
+            const kodeNota = `#MBA-${randomNum}`;
+            const now = new Date();
+            const tglCetak = now.toLocaleDateString('id-ID', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+            // Isi data ke elemen Nota Visual
+            document.getElementById('nota-kode').innerText = `NO: ${kodeNota}`;
+            document.getElementById('nota-tgl-cetak').innerText = tglCetak;
+            document.getElementById('nota-nama').innerText = namaPenyewa;
+            document.getElementById('nota-tgl-ambil').innerText = tglAmbilRaw || "Sesuai Konfirmasi";
+            document.getElementById('nota-durasi').innerText = `${durasi} Hari`;
+            document.getElementById('nota-tujuan').innerText = tujuan;
+            document.getElementById('nota-grand-total').innerText = formatRupiah(total);
+
+            const notaItemsContainer = document.getElementById('nota-items');
+            notaItemsContainer.innerHTML = "";
+
+            let rincianTeksWA = "";
+
+            keranjang.forEach((item, idx) => {
+                const pengali = item.satuan === 'pcs' ? 1 : durasi;
+                const subtotal = item.harga * item.qty * pengali;
+                const ketDurasi = item.satuan === 'pcs' ? `${item.qty} pcs x ${formatRupiah(item.harga)}` : `${item.qty} unit x ${durasi} hr x ${formatRupiah(item.harga)}`;
+
+                notaItemsContainer.innerHTML += `
+                    <div class="flex justify-between items-start text-[11px]">
+                        <div>
+                            <p class="font-bold text-stone-800">${item.nama}</p>
+                            <p class="text-[10px] text-stone-500">${ketDurasi}</p>
+                        </div>
+                        <span class="font-bold text-stone-800">${formatRupiah(subtotal)}</span>
+                    </div>
+                `;
+
+                rincianTeksWA += `${idx + 1}. *${item.nama}*\n   (${ketDurasi}) = *${formatRupiah(subtotal)}*\n`;
+            });
+
+            // Simpan format teks nota untuk WhatsApp & Copy
+            teksNotaTerakhir =
+                `*NOTA BOOKING SEWA ALAT*\n` +
+                `*MULYO BARENG ADVENTURE*\n` +
+                `No. Nota: *${kodeNota}*\n` +
+                `--------------------------------\n` +
+                `• Nama: *${namaPenyewa}*\n` +
+                `• Tgl Ambil: *${tglAmbilRaw || '-'}*\n` +
+                `• Durasi: *${durasi} Hari*\n` +
+                `• Tujuan: *${tujuan}*\n` +
+                `--------------------------------\n` +
+                `*Rincian Alat:*\n${rincianTeksWA}` +
+                `--------------------------------\n` +
+                `*TOTAL SEWA: ${formatRupiah(total)}*\n\n` +
+                `Halo Admin Mulyo Bareng Adventure, saya lampirkan nota booking di atas. Mohon konfirmasi ketersediaan stoknya ya min!`;
+
+            tutupKeranjang();
+            document.getElementById('modal-nota').classList.remove('hidden');
+        }
+
+        function tutupNota() {
+            document.getElementById('modal-nota').classList.add('hidden');
+        }
+
+        function kirimNotaWA() {
+            const url = `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(teksNotaTerakhir)}`;
+            window.open(url, '_blank');
+        }
+
+        function salinTeksNota() {
+            navigator.clipboard.writeText(teksNotaTerakhir).then(() => {
+                tampilkanToast("Teks nota berhasil disalin!");
+            });
+        }
+
+        function tampilkanToast(pesan) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-msg').innerText = pesan;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 2000);
+        }
+
+        // Inisialisasi awal
+        renderAlat('semua');
+    </script>
+</body>
+</html>
